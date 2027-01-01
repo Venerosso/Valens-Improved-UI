@@ -53,18 +53,20 @@ This doesn't overwrite any game files. To uninstall, delete the folder you made.
 
 1. Close the game.
 2. In the game's `DATA` folder, copy these files somewhere safe as a backup:
-   `ga_window.nbl`, `ga_window_w.nbl`, `ga_title_w_AE.nbl`, `ga_window_cm_w.nbl`
-3. Copy the four files from the zip into `DATA` and replace the originals.
+   `ga_window.nbl`, `ga_window_w.nbl`
+3. Copy the two files from the zip into `DATA` and replace the originals.
 
 To uninstall, put your backup files back.
+
+**Updating from v1.1.0 or older?** Those versions also changed the title screen and character creation. Put your original `ga_title_w_AE.nbl` and `ga_window_cm_w.nbl` back in `DATA`.
 
 ## What changes
 
 | Where it shows | Clementine | Astrum |
 | --- | --- | --- |
 | In game | Yes | Yes (`ga_window.nbl`, `ga_window_w.nbl`) |
-| Title screen | No | Yes, English widescreen only (`ga_title_w_AE.nbl`) |
-| Character creation | No | Yes, English widescreen only (`ga_window_cm_w.nbl`) |
+| Title screen | No | No |
+| Character creation | No | No |
 
 No texture is larger than 1024×1024. Some files are bigger than the originals because the textures are saved uncompressed.
 
@@ -82,12 +84,10 @@ These files only change the pictures, not the controls. The icons assume this la
 | F12 | RT | R2 |
 | Ctrl (in game) | LB / RB | L1 / R1 |
 | Shift (in game) | LT / RT | L2 / R2 |
-| Ctrl + arrows (title and character screens) | Right stick | Right stick |
-| Shift + arrows (title and character screens) | Left stick | Left stick |
 
 ## Textures
 
-The finished images are in [`textures/`](textures), named after the game textures they replace. `charamake01` and `charamake03` come in two versions, one for the title screen and one for character creation.
+The finished images are in [`textures/`](textures), named after the game textures they replace.
 
 ## Credits
 
