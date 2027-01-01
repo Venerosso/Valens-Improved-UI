@@ -21,7 +21,7 @@ The redrawn buttons and icons, the texture cleanup and the documentation were ma
 
 ## Eleriaqueen's work
 
-The weapon icons, menu icons, HUD lettering and emblem are based on texture sheets made by Eleriaqueen. They were resized, cleaned up and fitted to the game's textures for this project.
+The weapon icons, menu icons, HUD lettering and emblem are based on texture sheets made by Eleriaqueen. They were resized, cleaned up and fitted to the game's textures for this project, and are shared here with Eleriaqueen's permission.
 
 ## Trademarks
 

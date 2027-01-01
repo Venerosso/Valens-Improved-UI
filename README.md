@@ -66,7 +66,7 @@ To uninstall, put your backup files back.
 | Title screen | No | Yes, English widescreen only (`ga_title_w_AE.nbl`) |
 | Character creation | No | Yes, English widescreen only (`ga_window_cm_w.nbl`) |
 
-No texture is larger than 1024×1024. Some Astrum files are bigger than the originals because they are saved uncompressed.
+No texture is larger than 1024×1024. Some files are bigger than the originals because the textures are saved uncompressed.
 
 ## Button layout
 
