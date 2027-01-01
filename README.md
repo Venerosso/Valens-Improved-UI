@@ -28,13 +28,13 @@ The sharp text for names, items and stats comes from a separate mod, [PSU HD Fon
 
 ## Download
 
-Pick your server and your button set:
+Pick your button set. These files are for **Clementine**.
 
-| Buttons | Clementine | Astrum |
-| --- | --- | --- |
-| Keyboard | [Improved-UI-Keyboard-Clem.zip](downloads/Improved-UI-Keyboard-Clem.zip) | [Improved-UI-Keyboard-Astrum.zip](downloads/Improved-UI-Keyboard-Astrum.zip) |
-| Xbox | [Improved-UI-Xbox-Clem.zip](downloads/Improved-UI-Xbox-Clem.zip) | [Improved-UI-Xbox-Astrum.zip](downloads/Improved-UI-Xbox-Astrum.zip) |
-| PlayStation | [Improved-UI-PlayStation-Clem.zip](downloads/Improved-UI-PlayStation-Clem.zip) | [Improved-UI-PlayStation-Astrum.zip](downloads/Improved-UI-PlayStation-Astrum.zip) |
+| Buttons | Download |
+| --- | --- |
+| Keyboard | [Improved-UI-Keyboard-Clem.zip](downloads/Improved-UI-Keyboard-Clem.zip) |
+| Xbox | [Improved-UI-Xbox-Clem.zip](downloads/Improved-UI-Xbox-Clem.zip) |
+| PlayStation | [Improved-UI-PlayStation-Clem.zip](downloads/Improved-UI-PlayStation-Clem.zip) |
 
 ## Install
 
@@ -49,26 +49,15 @@ This doesn't overwrite any game files. To uninstall, delete the folder you made.
 
 ### Astrum
 
-> **Temporary method.** This is only for Astrum, and only until Astrum releases its mod support. It replaces game files, so make a backup first.
+Astrum isn't supported right now. Its armor palette only works with the original `ga_window.nbl` and `ga_window_w.nbl`, so any version of this mod that replaces them turns it off.
 
-1. Close the game.
-2. In the game's `DATA` folder, copy these files somewhere safe as a backup:
-   `ga_window.nbl`, `ga_window_w.nbl`
-3. Copy the two files from the zip into `DATA` and replace the originals.
-
-To uninstall, put your backup files back.
-
-**Updating from v1.1.0 or older?** Those versions also changed the title screen and character creation. Put your original `ga_title_w_AE.nbl` and `ga_window_cm_w.nbl` back in `DATA`.
+**Already installed an older version on Astrum?** Close the game and put your original files back in `DATA` from your backup: `ga_window.nbl`, `ga_window_w.nbl`, `ga_title_w_AE.nbl` and `ga_window_cm_w.nbl`.
 
 ## What changes
 
-| Where it shows | Clementine | Astrum |
-| --- | --- | --- |
-| In game | Yes | Yes (`ga_window.nbl`, `ga_window_w.nbl`) |
-| Title screen | No | No |
-| Character creation | No | No |
+The in-game menus, HUD and action palette. The title screen and character creation stay as they are.
 
-No texture is larger than 1024×1024. Some files are bigger than the originals because the textures are saved uncompressed.
+No texture is larger than 1024×1024. The mod file is bigger than the original because the textures are saved uncompressed.
 
 ## Button layout
 

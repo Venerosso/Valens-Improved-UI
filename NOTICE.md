@@ -10,7 +10,7 @@ This repository has no open-source license, such as MIT, on purpose. It includes
 
 Phantasy Star Universe, its game files and its original artwork belong to SEGA. That covers:
 
-- the game files inside the Clementine and Astrum zips, which are modified copies of the game's own files
+- the game files inside the download zips, which are modified copies of the game's own files
 - original game artwork that is still part of the textures and screenshots
 
 You need your own copy of the game to use these files. Please don't sell them or include them in anything that is sold.
