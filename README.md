@@ -16,6 +16,10 @@ These show the Xbox set in game.
 | --- | --- |
 | ![Weapon list with rank and weapon icons](docs/weapon-list.png) | ![Item details with LB and RB prompts](docs/item-details.png) |
 
+**Action palette**
+
+![Action palette with A, Y, X and RB prompts](docs/action-palette.png)
+
 **Weapon ranks**
 
 ![Weapon icons and rank icons for a class](docs/weapon-ranks.png)
