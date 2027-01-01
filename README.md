@@ -92,6 +92,7 @@ The finished images are in [`textures/`](textures), named after the game texture
 ## Credits
 
 - **SEGA** made Phantasy Star Universe and owns its game files and original artwork.
+- **Weapon icons, menu icons, HUD lettering and emblem:** Eleriaqueen.
 - **Base texture sheets, direction and in-game testing:** the project owner.
 - **New buttons, cleanup and documentation:** made with Claude, Anthropic's AI model.
 - **Fonts used for button lettering:** Exo 2, Michroma and Saira (SIL Open Font License 1.1).

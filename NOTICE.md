@@ -19,6 +19,10 @@ You need your own copy of the game to use these files. Please don't sell them or
 
 The redrawn buttons and icons, the texture cleanup and the documentation were made for this project by the owner with help from Claude, Anthropic's AI model. Many of them are based on SEGA's designs, so SEGA may also hold rights in them.
 
+## Eleriaqueen's work
+
+The weapon icons, menu icons, HUD lettering and emblem are based on texture sheets made by Eleriaqueen. They were resized, cleaned up and fitted to the game's textures for this project.
+
 ## Trademarks
 
 Phantasy Star Universe is a trademark of SEGA. Xbox is a trademark of Microsoft. PlayStation and its button shapes are trademarks of Sony Interactive Entertainment. They are used here only to show which button to press.
