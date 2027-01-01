@@ -2,7 +2,7 @@
 
 Clean button icons and menu textures for the Windows version of **Phantasy Star Universe: Ambition of the Illuminus**, in three sets: **keyboard**, **Xbox** and **PlayStation**.
 
-> **Made with AI.** The new buttons, cleanup work and documentation were made with Claude, Anthropic's AI model. The project owner directed the work, made the base texture sheets and tested it in the game.
+> **Made with AI.** The new buttons, partial cleanup work and documentation were made with Claude, Anthropic's AI model. The project owner directed the work, made the base texture sheets, cleaned up AI textures, remade textures from scratch and tested it in the game.
 
 ## Screenshots
 
